@@ -1,7 +1,7 @@
 {
   "name": "com.evialdev.savableobservable",
   "displayName": "SavableObservable",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "description": "MVVM/MVVC framework for Unity with built-in saving/loading support",
   "unity": "6000.5",  
   "repository": {
@@ -16,7 +16,6 @@
   },
   "license": "MIT",
   "dependencies": {
-    "com.unity.ugui": "1.0.0",
-    "com.unity.textmeshpro": "3.0.6"
+    "com.unity.ugui": "2.0.0"    
   }
 }

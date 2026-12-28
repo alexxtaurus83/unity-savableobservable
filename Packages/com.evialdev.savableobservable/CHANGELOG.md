@@ -1,5 +1,8 @@
 # Changelog
 
+## [3.0.1] - 2026-12-28
+- remvoved TextMeshPro
+
 ## [3.0.0] - 2026-11-24
 
 ### Added
