@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "CodeGraphContext": {
+      "type": "stdio",
+      "command": "C:\\Users\\alexx\\.local\\bin\\cgc.EXE",
+      "args": [
+        "mcp",
+        "start"
+      ],
+      "env": {
+        "DEFAULT_DATABASE": "falkordb-remote",
+        "FALKORDB_HOST": "192.168.0.42",
+        "FALKORDB_PORT": "6379",
+        "FALKORDB_GRAPH_NAME": "unity_savableobservable",
+        "MCP_TIMEOUT": "120000"
+      }
+    }
+  }
+}
